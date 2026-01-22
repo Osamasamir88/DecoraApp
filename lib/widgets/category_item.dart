@@ -15,7 +15,7 @@ class CategoryItem extends StatelessWidget {
       onTap: () {
         Navigator.push(
           context,
-          MaterialPageRoute(builder: (context) => ProdutDetailsScreen()),
+          MaterialPageRoute(builder: (context) => ProdutDetailsScreen(itemMedel: itemMedel,)),
         );
       },
       child: SizedBox(
